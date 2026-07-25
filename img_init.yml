@@ -1,0 +1,47 @@
+hyperparams:
+  angle_penalty_str: 0.01
+  use_scheduler: true
+  entropy_penalty_str: 0.1
+  schedule_start_point: 0.0
+  schedule_start_time: 0
+  schedule_duration: "half"
+  num_oscillations: 1
+  stop_threshold: null
+
+rhodarts_params:
+  - search_type: "RhoDARTS"
+    num_iterations: 1000
+    learning_rate: 0.1
+    CAS_Tmult: 0.1
+    use_hidden_units: true
+  - search_type: "RhoDARTS"
+    num_iterations: 10000
+    learning_rate: 0.1
+    CAS_Tmult: 0.5
+    use_hidden_units: true
+
+qdarts_params:
+  - search_type: "QDARTS"
+    num_iterations: 100
+    num_angle_iter: 10
+    learning_rate: 0.1
+    CAS_Tmult: 0.1
+    use_hidden_units: true
+    gumbel_temp: 0.05
+  - search_type: "QDARTS"
+    num_iterations: 1000
+    num_angle_iter: 10
+    learning_rate: 0.1
+    CAS_Tmult: 0.5
+    use_hidden_units: true
+    gumbel_temp: 0.05
+
+expt_params:
+  - image_size: 8
+    layer_factor: 3
+    hadamard_init: false
+    search_profile: 0
+  - image_size: 16
+    layer_factor: 12
+    hadamard_init: false
+    search_profile: 1

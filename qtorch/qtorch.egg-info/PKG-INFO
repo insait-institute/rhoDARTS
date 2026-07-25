@@ -1,0 +1,11 @@
+Metadata-Version: 2.1
+Name: qtorch
+Version: 0.0.0
+Summary: A PyTorch based library designed for quantum machine learning.
+Author: Swagat Kumar
+Author-email: swagat.kumar@insait.ai
+Description-Content-Type: text/markdown
+
+# Q-Torch
+A PyTorch based library designed for quantum machine learning.
+
