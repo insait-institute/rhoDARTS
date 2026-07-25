@@ -1,7 +1,5 @@
 # Simulating Mixed State Dynamics to Enable Differentiable Quantum Architecture Search
 
-This source code is provided for peer review purposes only.
-
 ## Installation
 Our code base makes use of our differentiable quantum simulation library qtorch. You will need to set up a conda environment with Python v3.11 or higher to run the code.
 
@@ -42,8 +40,6 @@ python -m examples.qas.image_init.utils -i 8 --data-path "${DATAPATH}" --mnist-p
 python -m examples.qas.image_init.macro_search --project-name "${PROJECT_NAME}" -c 0 -m -p 12 --data-path "${DATAPATH}" --mnist-path "${DATAPATH}" --cfg "${CFGPATH}"
 ```
 
-The MNIST images recovered from RhoDARTS and qDARTS can be found in `data/recovered_mnist_images/`, see the README file in that directory for more information. 
-
 ### VQE Experiments
 The module to run this experiment is `examples/qas/vqe/sweep.py`, use the `--help` option to see the command line arguments. 
 
@@ -64,3 +60,5 @@ python -m examples.qas.max_cut.macro_one_shot --project-name "${PROJECT_NAME}" -
 
 ## Experiment Data
 The experiment data from the runs that we have presented in the paper are provided in the csv files in the `run_data/` folder.
+
+The MNIST images recovered from RhoDARTS and qDARTS can be found in `data/recovered_mnist_images/`, see the README file in that directory for more information. 
